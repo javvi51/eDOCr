@@ -29,6 +29,7 @@ class rect(NodeMixin):
         self.y = y
         self.w = w
         self.h = h
+        self.size = size   ### adding this line for "AttributeError: can't set attribute 'size'"
         self.crop_img =crop_img
         self.state = state
         self.parent = parent
